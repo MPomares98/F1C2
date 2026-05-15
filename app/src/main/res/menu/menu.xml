@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/opc_abrir"
+        android:title="Abrir" /> <item
+    android:id="@+id/opc_editar"
+    android:title="Editar" /> <item
+    android:id="@+id/opc_desactivar"
+    android:title="Desactivar" /> <item
+    android:id="@+id/opc_info"
+    android:title="Información" /> </menu>
